@@ -10,7 +10,7 @@
   "url": "https://homeperfectionnow.com/",
   "telephone": "+966565964755",
   "email": "info@homeperfectionnow.com",
-  "description": "خدمات نقل الأثاث والفك والتركيب والتغليف في القصيم وبريدة والرياض.",
+  "description": "نقل العفش وفك الأثاث وتغليفه وتركيبه في بريدة وعنيزة ومنطقة القصيم والرياض.",
   "logo": "https://homeperfectionnow.com/wp-content/uploads/2024/11/cropped-home808.webp",
   "areaServed": [
     {
@@ -20,6 +20,10 @@
     {
       "@type": "Place",
       "name": "بريدة"
+    },
+    {
+      "@type": "Place",
+      "name": "عنيزة"
     },
     {
       "@type": "Place",
@@ -51,6 +55,11 @@
       "@type": "WebPage",
       "name": "نقل عفش ببريدة",
       "url": "https://homeperfectionnow.com/نقل-عفش-بريدة/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "نقل عفش بعنيزة",
+      "url": "https://homeperfectionnow.com/نقل-عفش-عنيزة/"
     }
   ]
 }

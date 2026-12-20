@@ -1,5 +1,5 @@
 {
-  "date": "2026-10-25T12:11:14.730Z",
+  "date": "2026-12-20T18:43:41.165Z",
   "pages": [
     {
       "path": "/moving-furniture-riyadh/",
@@ -90,7 +90,14 @@
       "beforeRequests": 13,
       "afterRequests": 1,
       "beforeBytes": 313281,
-      "afterBytes": 32129
+      "afterBytes": 17151
+    },
+    {
+      "path": "/نقل-عفش-عنيزة/",
+      "beforeRequests": 13,
+      "afterRequests": 1,
+      "beforeBytes": 313281,
+      "afterBytes": 17341
     }
   ]
 }

@@ -59,3 +59,14 @@
 .hp-migrated #page .elementor-element-e134128 :is(.elementor-element-1a045f9,.elementor-element-8f425ce,.elementor-element-7c122f7) :is(h2,h3,p){color:#233e70}
 .hp-migrated .hp-footer a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .hp-migrated .hp-page-content :is(p,li,h2,h3,h4) a:not(.elementor-button){text-decoration:underline;text-underline-offset:3px}
+.hp-areas{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:18px 12px}
+.hp-areas a,.hp-local a{color:var(--hp-navy);text-decoration:underline;text-underline-offset:4px;font-weight:700}
+.hp-areas a{padding:8px 16px;border-radius:10px;background:#eef4fa}
+.hp-local{margin:auto;max-width:850px;padding:32px 6% 96px;font-size:18px;line-height:1.95;color:var(--hp-ink)}
+.hp-local nav{font-size:15px}
+.hp-local h1,.hp-local h2{color:var(--hp-navy);line-height:1.5;margin:1.2em 0 .5em;font-size:clamp(23px,3vw,29px)}
+.hp-local h1{font-size:clamp(28px,4vw,42px);margin-top:.6em}
+.hp-local .hp-local-cta{display:inline-block;background:var(--hp-green);color:white;padding:10px 20px;border-radius:12px;text-decoration:none}
+.hp-local blockquote{margin:16px 0;padding:18px;background:#eef4fa;border-inline-start:4px solid var(--hp-green);font-style:normal}
+.hp-local-images{display:flex;gap:12px;flex-wrap:wrap}
+.hp-local-images img{flex:1 1 220px;min-width:0;max-height:260px;object-fit:cover;border-radius:12px;margin:0}

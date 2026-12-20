@@ -5,6 +5,7 @@ export function companySchema(schemas, profile) {
   const entity = {
     ...original, '@type': 'MovingCompany', '@id': id,
     name: profile.name, alternateName: [...new Set([profile.shortName, profile.alternateName, original.name, ...[original.alternateName || []].flat()])].filter(Boolean),
+    description: profile.description, areaServed: profile.serviceAreas.map(name => ({ "@type": "Place", name })),
     url: profile.url, telephone: profile.telephone, email: profile.email,
     logo: profile.logo, image: profile.logo,
     contactPoint: { '@type': 'ContactPoint', telephone: profile.telephone, contactType: 'customer service', availableLanguage: ['ar'] },

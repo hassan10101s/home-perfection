@@ -44,7 +44,7 @@ const links = [
     <a href="/" aria-label="البيت المثالي، الرئيسية"><img src="/wp-content/uploads/2024/11/cropped-home808-74x50.webp" srcset="/wp-content/uploads/2024/11/cropped-home808-74x50.webp 74w, /wp-content/uploads/2024/11/cropped-home808-300x202.webp 300w" sizes="74px" width="74" height="50" alt="البيت المثالي"></a>
     <nav aria-label="القائمة الرئيسية" class="hp-desktop-links">
       <template v-for="(link, index) in links" :key="link.to">
-        <details v-if="index === 3" class="hp-services"><summary>خدمتنا</summary><div><a href="/moving-furniture-riyadh/">نقل عفش بالرياض</a><a href="/دينا-نقل-عفش-بالرياض/">دينا نقل عفش بالرياض</a><a href="/نقل-عفش-بريدة/">نقل عفش ببريدة</a></div></details>
+        <details v-if="index === 3" class="hp-services"><summary>خدماتنا</summary><div><a href="/moving-furniture-riyadh/">نقل عفش بالرياض</a><a href="/دينا-نقل-عفش-بالرياض/">دينا نقل عفش بالرياض</a><a href="/نقل-عفش-بريدة/">نقل عفش ببريدة</a><a href="/نقل-عفش-عنيزة/">نقل عفش بعنيزة</a><a href="/شركة-نقل-عفش-بالقصيم/">أسعار النقل بالقصيم</a></div></details>
         <a :href="link.to" :aria-current="isCurrent(link.to) ? 'page' : undefined">{{ link.label }}</a>
       </template>
     </nav>
@@ -56,7 +56,7 @@ const links = [
       <a v-for="link in links" :key="link.to" :href="link.to" :aria-current="isCurrent(link.to) ? 'page' : undefined" @click="closeMenu()">{{ link.label }}</a>
       <a href="/moving-furniture-riyadh/" @click="closeMenu()">نقل عفش بالرياض</a>
       <a href="/دينا-نقل-عفش-بالرياض/" @click="closeMenu()">دينا نقل عفش بالرياض</a>
-      <a href="/نقل-عفش-بريدة/" @click="closeMenu()">نقل عفش ببريدة</a>
+      <a href="/نقل-عفش-بريدة/" @click="closeMenu()">نقل عفش ببريدة</a><a href="/نقل-عفش-عنيزة/" @click="closeMenu()">نقل عفش بعنيزة</a><a href="/شركة-نقل-عفش-بالقصيم/" @click="closeMenu()">أسعار النقل بالقصيم</a>
     </nav>
   </header>
 </template>

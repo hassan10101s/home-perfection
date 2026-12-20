@@ -3,6 +3,10 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import { load } from 'cheerio';
 const manifest=JSON.parse(await readFile('content/manifest.json','utf8'));
+const sitemap=load(await readFile('.output/public/sitemap.xml','utf8'),{xml:true});
+assert.deepEqual(sitemap('loc').map((_,el)=>sitemap(el).text()).get().sort(),manifest.map(p=>p.canonical).sort());
+const localPages = new Map([['75','بريدة'],['1527','عنيزة']]);
+const hero=JSON.parse(await readFile('content/home-hero.json','utf8'));
 const baseline=JSON.parse(await readFile('migration/baseline.json','utf8'));
 const company=JSON.parse(await readFile('content/company.json','utf8'));
 const site=JSON.parse(await readFile('content/site.json','utf8'));
@@ -32,7 +36,26 @@ for(const item of manifest){
   const original=load(await readFile(`content/pages/${item.id}.html`,'utf8'));
   const text=s=>s.replace(/\s+/g,' ').trim();assert.ok(text($('#main-content').text()).includes(text(original('body').text())),'page text missing');
   assert.equal($('#main-content h1').length,item.path==='/'?1:original('h1').length,'H1 changed');
-  assert.deepEqual($('#main-content h1, #main-content h2, #main-content h3').filter((_,e)=>!$(e).closest('.hp-quote').length).map((_,e)=>$(e).text().replace(/\s+/g,'')).get(),baseline.pages.find(p=>p.id===item.id).headings.map(s=>s.replace(/\s+/g,'')),'original headings changed');
+  const expected = localPages.has(item.id) || ['12','1419','382'].includes(item.id)
+    ? original('h1,h2,h3').map((_,e)=>original(e).text()).get()
+    : [...baseline.pages.find(p=>p.id===item.id).headings];
+  if(item.id==='12'){
+    expected.unshift(hero.title);
+    assert.equal($('head meta[name="google-site-verification"]').length,1);
+    assert.equal($('[data-nosnippet] img.wp-image-948').length,1);
+  }
+  assert.deepEqual($('#main-content h1, #main-content h2, #main-content h3').filter((_,e)=>!$(e).closest('.hp-quote').length).map((_,e)=>$(e).text().replace(/\s+/g,'')).get(),expected.map(s=>s.replace(/\s+/g,'')),'unexpected headings');
+  if(localPages.has(item.id)){
+    const city=localPages.get(item.id);
+    assert.equal($('h1').length,1);
+    for(const value of [item.title,$('h1').text(),$('meta[name=description]').attr('content')]) assert.ok(value.includes(city));
+    assert.equal(renderedNodes.find(n=>n['@type']==='Service')?.areaServed.name,city);
+    assert.equal($('link[rel=canonical]').attr('href'),item.canonical);
+    assert.ok($('#main-content a[href="/حساب-تكلفة-النقل/"]').length);
+  }
+  if(['12','1419'].includes(item.id)){
+    for(const p of manifest.filter(p=>localPages.has(p.id))) assert.ok($('#main-content a[href="'+p.path+'"]').length);
+  }
   assert.equal($('#main-content script').length,0,'legacy scripts remain');assert.equal($('[onclick],[onerror],[onload]').length,0,'inline event handlers remain');
   const tasks=[];
   $('img[src],source[src],source[srcset],video[src],link[rel=stylesheet],link[rel=icon],link[rel=apple-touch-icon]').each((_,el)=>{const n=$(el);const urls=n.attr('srcset')?n.attr('srcset').split(',').map(s=>s.trim().split(/\s+/)[0]):[n.attr('src')||n.attr('href')];for(const u of urls){if(u?.startsWith('/')){images++;tasks.push(access(path.join(root,decodeURI(u.split('?')[0]))).catch(()=>errors.push(`${item.path}: missing asset ${u}`)))}}});

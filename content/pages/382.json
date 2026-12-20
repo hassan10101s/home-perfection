@@ -1,7 +1,7 @@
 {
   "id": "382",
   "path": "/حساب-تكلفة-النقل/",
-  "title": "حساب تكلفة النقل",
+  "title": "طلب عرض سعر لنقل العفش بالقصيم والرياض | البيت المثالي",
   "canonical": "https://homeperfectionnow.com/حساب-تكلفة-النقل/",
   "bodyClass": "rtl wp-singular page-template-default page page-id-382 wp-custom-logo wp-embed-responsive wp-theme-astra ast-desktop ast-page-builder-template ast-no-sidebar astra-4.13.2 ast-single-post ast-inherit-site-logo-transparent ast-hfb-header elementor-default elementor-template-full-width elementor-kit-27 elementor-page elementor-page-382",
   "css": [
@@ -29,7 +29,7 @@
     },
     {
       "name": "description",
-      "content": "احسب تكلفه النقل بكل سهولة بضغط زر فقط"
+      "content": "حدّد موقعي التحميل والتنزيل وعدد الغرف والطوابق وخيارات التغليف. أرسل تفاصيل نقل العفش عبر واتساب ليقدّر فريق البيت المثالي التكلفة."
     },
     {
       "property": "og:locale",
@@ -41,11 +41,11 @@
     },
     {
       "property": "og:title",
-      "content": "حساب تكلفة النقل"
+      "content": "طلب عرض سعر لنقل العفش بالقصيم والرياض | البيت المثالي"
     },
     {
       "property": "og:description",
-      "content": "احسب تكلفه النقل بكل سهولة بضغط زر فقط"
+      "content": "حدّد موقعي التحميل والتنزيل وعدد الغرف والطوابق وخيارات التغليف. أرسل تفاصيل نقل العفش عبر واتساب ليقدّر فريق البيت المثالي التكلفة."
     },
     {
       "property": "og:url",
@@ -108,13 +108,13 @@
           "@type": "WebPage",
           "@id": "https://homeperfectionnow.com/%d8%ad%d8%b3%d8%a7%d8%a8-%d8%aa%d9%83%d9%84%d9%81%d8%a9-%d8%a7%d9%84%d9%86%d9%82%d9%84/",
           "url": "https://homeperfectionnow.com/%d8%ad%d8%b3%d8%a7%d8%a8-%d8%aa%d9%83%d9%84%d9%81%d8%a9-%d8%a7%d9%84%d9%86%d9%82%d9%84/",
-          "name": "حساب تكلفة النقل",
+          "name": "طلب عرض سعر لنقل العفش بالقصيم والرياض | البيت المثالي",
           "isPartOf": {
             "@id": "https://homeperfectionnow.com/#website"
           },
           "datePublished": "2024-12-08T15:27:20+00:00",
           "dateModified": "2026-02-13T19:35:48+00:00",
-          "description": "احسب تكلفه النقل بكل سهولة بضغط زر فقط",
+          "description": "حدّد موقعي التحميل والتنزيل وعدد الغرف والطوابق وخيارات التغليف. أرسل تفاصيل نقل العفش عبر واتساب ليقدّر فريق البيت المثالي التكلفة.",
           "breadcrumb": {
             "@id": "https://homeperfectionnow.com/%d8%ad%d8%b3%d8%a7%d8%a8-%d8%aa%d9%83%d9%84%d9%81%d8%a9-%d8%a7%d9%84%d9%86%d9%82%d9%84/#breadcrumb"
           },
@@ -141,7 +141,7 @@
             {
               "@type": "ListItem",
               "position": 2,
-              "name": "حساب-تكلفة-النقل"
+              "name": "طلب عرض سعر لنقل العفش بالقصيم والرياض | البيت المثالي"
             }
           ]
         },
@@ -279,43 +279,6 @@
             "bestRating": "5",
             "worstRating": "1"
           }
-        },
-        {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "ما هي أفضل شركة نقل عفش بالرياض وبريدة؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "تعتبر شركة البيت المثالي الأفضل بفضل خبرتها الطويلة، وتوفير عمالة مدربة، وضمان شامل على المنقولات، وتغطية شاملة لمناطق الرياض والقصيم وبريدة."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "كم سعر نقل العفش في الرياض؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "نقدم أسعاراً تنافسية تبدأ من 190 ريال للمشاوير البسيطة، ويتم تحديد السعر النهائي بناءً على حجم العفش وعدد الغرف والمسافة، مع تقديم عاينة مجانية."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "هل تقدمون ضمان على نقل الأثاث؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "نعم، نقدم في البيت المثالي ضماناً شاملاً ضد الخدش أو الكسر أثناء عملية النقل والفك والتركيب لضمان راحة العميل."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "هل توفرون ونش رفع أثاث؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "نعم، لدينا أوناش رفع هيدروليكية حديثة لتنزيل ورفع الأثاث للأدوار العليا بأمان تام دون تعريضه للاحتكاك بالسلالم."
-              }
-            }
-          ]
         }
       ]
     }
