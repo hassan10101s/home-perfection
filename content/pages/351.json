@@ -29,6 +29,10 @@
       "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
     },
     {
+      "name": "description",
+      "content": "تواصل مع البيت المثالي لنقل العفش في بريدة وعنيزة والقصيم والرياض. اتصل على 0565964755 أو أرسل تفاصيل الأثاث وموعد النقل عبر واتساب."
+    },
+    {
       "property": "og:locale",
       "content": "ar_AR"
     },
@@ -42,7 +46,7 @@
     },
     {
       "property": "og:description",
-      "content": "0565964755 info@homeperfectionnow.com"
+      "content": "تواصل مع البيت المثالي لنقل العفش في بريدة وعنيزة والقصيم والرياض. اتصل على 0565964755 أو أرسل تفاصيل الأثاث وموعد النقل عبر واتساب."
     },
     {
       "property": "og:url",
@@ -122,7 +126,8 @@
                 "https://homeperfectionnow.com/connect/"
               ]
             }
-          ]
+          ],
+          "description": "تواصل مع البيت المثالي لنقل العفش في بريدة وعنيزة والقصيم والرياض. اتصل على 0565964755 أو أرسل تفاصيل الأثاث وموعد النقل عبر واتساب."
         },
         {
           "@type": "BreadcrumbList",

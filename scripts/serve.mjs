@@ -9,8 +9,8 @@ const server=http.createServer(async(req,res)=>{
     let file=path.resolve(root,`.${pathname}`);
     if(file!==root&&!file.startsWith(root+path.sep)){res.writeHead(403);res.end();return}
     const redirectText=await readFile(path.join(root,'_redirects'),'utf8').catch(()=>'');
-    const redirect=redirectText.split('\n').map(s=>s.trim().split(/\s+/)).find(rule=>rule[0]===pathname);
-    if(redirect){res.writeHead(Number(redirect[2])||301,{Location:encodeURI(redirect[1])});res.end();return}
+    const redirect=redirectText.split('\n').map(s=>s.trim().split(/\s+/)).find(rule=>decodeURI(rule[0])===pathname);
+    if(redirect){res.writeHead(Number(redirect[2])||301,{Location:encodeURI(decodeURI(redirect[1]))});res.end();return}
     if((await stat(file).catch(()=>null))?.isDirectory())file=path.join(file,'index.html');
     let data;let status=200;
     try{data=await readFile(file)}catch{file=path.join(root,'404.html');data=await readFile(file);status=404}
