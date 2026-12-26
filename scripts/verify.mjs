@@ -43,6 +43,14 @@ for(const item of manifest){
     expected.unshift(hero.title);
     assert.equal($('head meta[name="google-site-verification"]').length,1);
     assert.equal($('[data-nosnippet] img.wp-image-948').length,1);
+    assert.ok($('[data-nosnippet] details a[href^="tel:"]').length,'booking snippet exclusion missing');
+    assert.ok($('.hp-price-guide a[href="/شركة-نقل-عفش-بالقصيم/#prices"]').length);
+    assert.equal($('meta[name=description]').attr('content'),$('meta[property="og:description"]').attr('content'));
+    const prices=load(await readFile(path.join(root,'شركة-نقل-عفش-بالقصيم','index.html'),'utf8'));
+    assert.equal(prices('#prices').length,1);
+    const amounts=$('.hp-price-guide strong').map((_,e)=>$(e).text()).get();
+    assert.equal(amounts.length,2);
+    for(const amount of amounts)assert.ok(prices('table').text().includes(amount),'homepage price missing in price table');
   }
   assert.deepEqual($('#main-content h1, #main-content h2, #main-content h3').filter((_,e)=>!$(e).closest('.hp-quote').length).map((_,e)=>$(e).text().replace(/\s+/g,'')).get(),expected.map(s=>s.replace(/\s+/g,'')),'unexpected headings');
   if(localPages.has(item.id)){

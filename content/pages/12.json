@@ -1,7 +1,7 @@
 {
   "id": "12",
   "path": "/",
-  "title": "أفضل شركة نقل العفش بالقصيم | بريدة وعنيزة",
+  "title": "شركة نقل عفش بالقصيم | أسعار الدينا ونقل الشقق ببريدة وعنيزة",
   "canonical": "https://homeperfectionnow.com/",
   "bodyClass": "rtl home wp-singular page-template-default page page-id-12 wp-custom-logo wp-embed-responsive wp-theme-astra ast-desktop ast-plain-container ast-no-sidebar astra-4.13.2 ast-single-post ast-inherit-site-logo-transparent ast-theme-transparent-header ast-hfb-header elementor-default elementor-template-full-width elementor-kit-27 elementor-page elementor-page-12",
   "css": [
@@ -32,7 +32,7 @@
     },
     {
       "name": "description",
-      "content": "تنتقل داخل بريدة أو عنيزة أو بين مدن القصيم؟ اختر نقل العفش مع الفك والتغليف والتركيب، وأرسل عدد الغرف وموقعي النقل عبر واتساب لطلب عرض سعر."
+      "content": "تبدأ تكلفة نقل العفش داخل بريدة من 300 ريال مع الفك والتغليف والتركيب. قارنها بسعر الدينا مع السائق، واطلب تسعيرة لنقل شقتك في عنيزة أو بين مدن القصيم."
     },
     {
       "property": "og:locale",
@@ -44,11 +44,11 @@
     },
     {
       "property": "og:title",
-      "content": "أفضل شركة نقل العفش بالقصيم | بريدة وعنيزة"
+      "content": "شركة نقل عفش بالقصيم | أسعار الدينا ونقل الشقق ببريدة وعنيزة"
     },
     {
       "property": "og:description",
-      "content": "تنتقل داخل بريدة أو عنيزة أو بين مدن القصيم؟ اختر نقل العفش مع الفك والتغليف والتركيب، وأرسل عدد الغرف وموقعي النقل عبر واتساب لطلب عرض سعر."
+      "content": "تبدأ تكلفة نقل العفش داخل بريدة من 300 ريال مع الفك والتغليف والتركيب. قارنها بسعر الدينا مع السائق، واطلب تسعيرة لنقل شقتك في عنيزة أو بين مدن القصيم."
     },
     {
       "property": "og:url",
@@ -57,10 +57,6 @@
     {
       "property": "og:site_name",
       "content": "البيت المثالي للخدمات المتكاملة"
-    },
-    {
-      "property": "article:modified_time",
-      "content": "2026-10-11T15:36:56+00:00"
     },
     {
       "property": "og:image",
@@ -100,37 +96,10 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "AdvertiserContentArticle",
-          "@id": "https://homeperfectionnow.com/#article",
-          "isPartOf": {
-            "@id": "https://homeperfectionnow.com/"
-          },
-          "author": {
-            "name": "hassa10101s",
-            "@id": "https://homeperfectionnow.com/#/schema/person/45fb39299bbc62e3d76d6cc333646d28"
-          },
-          "headline": "أفضل شركة نقل العفش بالقصيم | بريدة وعنيزة",
-          "datePublished": "2024-11-27T22:45:42+00:00",
-          "dateModified": "2026-10-11T15:36:56+00:00",
-          "mainEntityOfPage": {
-            "@id": "https://homeperfectionnow.com/"
-          },
-          "wordCount": 2,
-          "publisher": {
-            "@id": "https://homeperfectionnow.com/#organization"
-          },
-          "image": {
-            "@id": "https://homeperfectionnow.com/#primaryimage"
-          },
-          "thumbnailUrl": "https://homeperfectionnow.com/wp-content/uploads/2026/01/HOME-perfection2-1024x483.webp",
-          "inLanguage": "ar",
-          "description": "تنتقل داخل بريدة أو عنيزة أو بين مدن القصيم؟ اختر نقل العفش مع الفك والتغليف والتركيب، وأرسل عدد الغرف وموقعي النقل عبر واتساب لطلب عرض سعر."
-        },
-        {
           "@type": "WebPage",
           "@id": "https://homeperfectionnow.com/",
           "url": "https://homeperfectionnow.com/",
-          "name": "أفضل شركة نقل العفش بالقصيم | بريدة وعنيزة",
+          "name": "شركة نقل عفش بالقصيم | أسعار الدينا ونقل الشقق ببريدة وعنيزة",
           "isPartOf": {
             "@id": "https://homeperfectionnow.com/#website"
           },
@@ -145,8 +114,8 @@
           },
           "thumbnailUrl": "https://homeperfectionnow.com/wp-content/uploads/2026/01/HOME-perfection2-1024x483.webp",
           "datePublished": "2024-11-27T22:45:42+00:00",
-          "dateModified": "2026-10-11T15:36:56+00:00",
-          "description": "تنتقل داخل بريدة أو عنيزة أو بين مدن القصيم؟ اختر نقل العفش مع الفك والتغليف والتركيب، وأرسل عدد الغرف وموقعي النقل عبر واتساب لطلب عرض سعر.",
+          "dateModified": "2026-12-26",
+          "description": "تبدأ تكلفة نقل العفش داخل بريدة من 300 ريال مع الفك والتغليف والتركيب. قارنها بسعر الدينا مع السائق، واطلب تسعيرة لنقل شقتك في عنيزة أو بين مدن القصيم.",
           "breadcrumb": {
             "@id": "https://homeperfectionnow.com/#breadcrumb"
           },
@@ -225,22 +194,6 @@
           "image": {
             "@id": "https://homeperfectionnow.com/#/schema/logo/image/"
           }
-        },
-        {
-          "@type": "Person",
-          "@id": "https://homeperfectionnow.com/#/schema/person/45fb39299bbc62e3d76d6cc333646d28",
-          "name": "hassa10101s",
-          "image": {
-            "@type": "ImageObject",
-            "inLanguage": "ar",
-            "@id": "https://homeperfectionnow.com/wp-content/litespeed/avatar/bd886cb244036e5a1c3aa9e1b188afdd.jpg?ver=1792265264",
-            "url": "https://homeperfectionnow.com/wp-content/litespeed/avatar/bd886cb244036e5a1c3aa9e1b188afdd.jpg?ver=1792265264",
-            "contentUrl": "https://homeperfectionnow.com/wp-content/litespeed/avatar/bd886cb244036e5a1c3aa9e1b188afdd.jpg?ver=1792265264",
-            "caption": "hassa10101s"
-          },
-          "sameAs": [
-            "https://homeperfectionnow.com"
-          ]
         }
       ]
     },
@@ -461,5 +414,5 @@
     }
   ],
   "isQuote": false,
-  "modified": "2026-10-11T15:36:56"
+  "modified": "2026-12-26"
 }

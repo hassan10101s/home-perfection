@@ -70,3 +70,11 @@
 .hp-local blockquote{margin:16px 0;padding:18px;background:#eef4fa;border-inline-start:4px solid var(--hp-green);font-style:normal}
 .hp-local-images{display:flex;gap:12px;flex-wrap:wrap}
 .hp-local-images img{flex:1 1 220px;min-width:0;max-height:260px;object-fit:cover;border-radius:12px;margin:0}
+
+.hp-price-guide{max-width:960px;margin:0 auto;padding:24px 5% 4px;color:var(--hp-ink);text-align:center}
+.hp-price-guide h2{font-size:clamp(23px,3vw,32px);line-height:1.5;color:var(--hp-navy);margin:0 0 12px}
+.hp-price-guide p{font-size:17px;line-height:1.9;margin:6px auto;max-width:780px}
+.hp-price-guide strong{white-space:nowrap;color:var(--hp-green)}
+.hp-price-guide .hp-areas a:last-child{background:var(--hp-green);color:white;text-decoration:none}
+#prices{scroll-margin-top:100px}
+@media(max-width:660px){.hp-price-guide p{text-align:start}.hp-price-guide .hp-areas{padding-inline:0;display:grid;grid-template-columns:1fr 1fr}.hp-price-guide .hp-areas a{padding:10px 5px;font-size:15px}}
